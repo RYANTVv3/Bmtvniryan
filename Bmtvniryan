@@ -4,17 +4,6 @@ M3U playlist
 M3U billed-msg="M3U PLAYLIST BY: RYANTV"
 
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imghippo.com/files/PrTB4457KIo.jpg" group-title="RYANTV CHANNELS", PBB live collab 3.0 extra
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1044e7ece2d741bcafe80d8613da104f:f5e17f169ff05ea40c5d3f065f523942
-https://abslive.akamaized.net/dash/live/2099522/pinoybigbrothercollabedition30live/manifest.mpd
-
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imghippo.com/files/iGp5266Np.jpg" group-title="RYANTV CHANNELS", PBB 3.0 MAIN LIVE
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1044e7ece2d741bcafe80d8613da104f:f5e17f169ff05ea40c5d3f065f523942
-https://pbbcollab.com/api/live/mpd/main.mpd
 
 #EXTINF:-1 tvg-id="PPV.EVENTS.Dummy.us" tvg-logo="https://i.imghippo.com/files/MS7869TpA.jpg"group-title="RYANTV CHANNELS",UNDERCOVER BOSS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0
