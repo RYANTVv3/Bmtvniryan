@@ -10,6 +10,67 @@ M3U billed-msg="M3U PLAYLIST BY: RYANTV"
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
 @@@@@@@@@####@########@@
 
+#EXTINF:-1 group-title="NBA" tvg-logo="https://images.vexels.com/media/users/3/129260/isolated/preview/8cc957ea29f8a0f2f48cbba08afcb901-atlanta-hawks-logo-by-vexels.png" ,NBA: ATLANTA HAWKS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102109
+#EXTINF:-1 group-title="NBA" tvg-logo="https://assets.stickpng.com/images/58419c6aa6515b1e0ad75a61.png" ,NBA: BOSTON CELTICS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102110
+#EXTINF:-1 group-title="NBA" tvg-logo="https://www.pngmart.com/files/22/Brooklyn-Nets-PNG-Photo.png" ,NBA: BROOKLYN NETS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102111
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Charlotte_Hornets_%282014%29.svg/1280px-Charlotte_Hornets_%282014%29.svg.png" tvg-id="directv1_charlottenbacharlottehornets" ,NBA: CHARLOTTE HORNETS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102112
+#EXTINF:-1 group-title="NBA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Logo_of_Chicago_Bulls.svg/1280px-Logo_of_Chicago_Bulls.svg.png" ,NBA: CHICAGO BULLS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102113
+#EXTINF:-1 group-title="NBA" tvg-logo="https://assets.stickpng.com/images/58419c8da6515b1e0ad75a63.png" tvg-id="directv1_toledonbaclevelandcavaliers" ,NBA: CLEVELAND CAVALIERS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102114
+#EXTINF:-1 group-title="NBA" tvg-logo="https://www.stickpng.com/assets/images/58419cd6a6515b1e0ad75a68.png" ,NBA: DALLAS MAVERICKS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102115
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/76/Denver_Nuggets.svg/1280px-Denver_Nuggets.svg.png" ,NBA: DENVER NUGGETS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102116
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Logo_of_the_Detroit_Pistons.svg/1280px-Logo_of_the_Detroit_Pistons.svg.png" tvg-id="directv1_toledonbadetroitpistons" ,NBA: DETROIT PISTONS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102117
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/01/Golden_State_Warriors_logo.svg/1280px-Golden_State_Warriors_logo.svg.png" ,NBA: GOLDEN STATE WARRIORS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102118
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/28/Houston_Rockets.svg/1280px-Houston_Rockets.svg.png" ,NBA: HOUSTON ROCKETS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102119
+#EXTINF:-1 group-title="NBA" tvg-logo="https://www.stickpng.com/assets/images/58419b8da6515b1e0ad75a52.png" tvg-id="directv1_mcallennbaindianapacers" ,NBA: INDIANA PACERS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102120
+#EXTINF:-1 group-title="NBA" tvg-logo="https://imgu.rs/i/NBATeams/LAClippers.png" tvg-id="directv1_losangelesnbalosangelesclippers" ,NBA: LOS ANGELES CLIPPERS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102121
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Los_Angeles_Lakers_logo.svg/1280px-Los_Angeles_Lakers_logo.svg.png" ,NBA: LOS ANGELES LAKERS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102122
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Memphis_Grizzlies.svg/1280px-Memphis_Grizzlies.svg.png" tvg-id="directv1_newyorknbamemphisgrizzlies" ,NBA: MEMPHIS GRIZZLIES
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102123
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Miami_Heat_logo.svg/960px-Miami_Heat_logo.svg.png" ,NBA: MIAMI HEAT
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102124
+#EXTINF:-1 group-title="NBA" tvg-logo="https://vm-storage.nyc3.digitaloceanspaces.com/2021/09/milwaukee-bucks-15.png" tvg-id="nbcwtmj.us" ,NBA: MILWAUKEE BUCKS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102125
+#EXTINF:-1 group-title="NBA" tvg-logo="https://www.stickpng.com/assets/images/58419bc5a6515b1e0ad75a56.png" tvg-id="directv1_newyorknbaminnesotatimberwolves" ,NBA: MINNESOTA TIMBERWOLVES
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102106
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0d/New_Orleans_Pelicans_logo.svg/1280px-New_Orleans_Pelicans_logo.svg.png" tvg-id="nbcwdsu.us" ,NBA: NEW ORLEANS PELICANS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102107
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/25/New_York_Knicks_logo.svg/1280px-New_York_Knicks_logo.svg.png" ,NBA: NEW YORK KNICKS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102126
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Oklahoma_City_Thunder.svg/1280px-Oklahoma_City_Thunder.svg.png" tvg-id="nbc4kfor.us" ,NBA: OKLAHOMA CITY THUNDER
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102108
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/10/Orlando_Magic_logo.svg/1280px-Orlando_Magic_logo.svg.png" tvg-id="directv1_orlandonbaorlandomagic" ,NBA: ORLANDO MAGIC
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102127
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0e/Philadelphia_76ers_logo.svg/1280px-Philadelphia_76ers_logo.svg.png" tvg-id="nbc10wcau.us" ,NBA: PHILADELPHIA 76ERS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102128
+#EXTINF:-1 group-title="NBA" tvg-logo="https://www.stickpng.com/assets/images/58419d52a6515b1e0ad75a6d.png" ,NBA: PHOENIX SUNS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102129
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/2/21/Portland_Trail_Blazers_logo.svg/1280px-Portland_Trail_Blazers_logo.svg.png" ,NBA: PORTLAND TRAIL BLAZERS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102130
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c7/SacramentoKings.svg/1280px-SacramentoKings.svg.png" tvg-id="nbckcra.us" ,NBA: SACRAMENTO KINGS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102131
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/San_Antonio_Spurs.svg/1280px-San_Antonio_Spurs.svg.png" tvg-id="nbcwoai.us" ,NBA: SAN ANTONIO SPURS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102132
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/36/Toronto_Raptors_logo.svg/1280px-Toronto_Raptors_logo.svg.png" ,NBA: TORONTO RAPTORS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102133
+#EXTINF:-1 group-title="NBA" tvg-logo="https://assets.stickpng.com/images/58419bb6a6515b1e0ad75a55.png" ,NBA: UTAH JAZZ
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102134
+#EXTINF:-1 group-title="NBA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/02/Washington_Wizards_logo.svg/1280px-Washington_Wizards_logo.svg.png" tvg-id="nbc7witn.us" ,NBA: WASHINGTON WIZARDS
+http://api.zforce.tv:826/TonyMc2021/jwFNrJxwHc/102135
+
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bgLEOj9ygdhgROBkUJ-LEOsDeXs4YYppaIf98I4co_lXEJydFWQomW6V&s=10"
 
 #EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg" group-title="▶ VOD ENGLISH",Street Fighter (2026)
